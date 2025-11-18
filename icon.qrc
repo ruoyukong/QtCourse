@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../icon/xinjian.png</file>
+        <file>../../icon/baocun.png</file>
+        <file>../../icon/chaxun.png</file>
+        <file>../../icon/chexiao.png</file>
+        <file>../../icon/dakai.png</file>
+        <file>../../icon/fuzhi.png</file>
+        <file>../../icon/gongjulan.png</file>
+        <file>../../icon/hanghao.png</file>
+        <file>../../icon/huanhang.png</file>
+        <file>../../icon/huifu.png</file>
+        <file>../../icon/jianqie.png</file>
+        <file>../../icon/lingcunwei.png</file>
+        <file>../../icon/tihuan.png</file>
+        <file>../../icon/zhantie.png</file>
+        <file>../../icon/zhuangtailan.png</file>
+        <file>../../icon/ziti.png</file>
+    </qresource>
+</RCC>
